@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Looksmax Moderator Tools",
+  "version": "1.0",
+  "description": "Filter and manage reports on looksmax.org",
+  "author": "Arzenic",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://looksmax.org/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://looksmax.org/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end"
+    }
+  ],
+  "icons": {
+    "16": "icon_16.png",
+    "48": "icon_48.png",
+    "128": "icon_128.png"
+  }
+}
