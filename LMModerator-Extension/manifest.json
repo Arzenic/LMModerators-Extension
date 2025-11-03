@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Looksmax Moderator Tools",
+  "name": "Looksmax Moderator Extension",
   "version": "1.0",
-  "description": "Filter and manage reports on looksmax.org",
+  "description": "Filtering tool made with love by Arzenic.. My last gift, enjoy :)",
   "author": "Arzenic",
   "permissions": [
     "activeTab",
